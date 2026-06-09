@@ -1,0 +1,27 @@
+{
+  "name": "chitchat-ai-bot",
+  "version": "1.0.0",
+  "description": "AI bot participant for the chitchat markdown thread",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "reply": "ts-node src/index.ts reply",
+    "watch": "ts-node src/index.ts watch"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.55.0",
+    "chokidar": "^4.0.3",
+    "dotenv": "^16.5.0",
+    "gray-matter": "^4.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
